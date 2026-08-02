@@ -17,6 +17,14 @@ export const generateNoteId = async () => {
   return lastId.length;
 }
 
+/* export const addNote = async (content: string, important: boolean) => {
+  const user = await db.query.users.findFirst({
+    orderBy: sql`RANDOM()`,
+  })
+
+  await db.insert(notes).values({ content, important, userId: user.id })
+} */
+
 export const addNote = async (content: string, important: boolean, userId: number) => {
   await db.insert(notes).values({
     content,

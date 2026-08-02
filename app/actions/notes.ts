@@ -9,7 +9,7 @@ export const createNote = async (formData: FormData) => {
   const id = await generateNoteId() + 1;
   const content = formData.get("content") as string
   const important = formData.get("important") === "on"
-  await addNote(id, content, important)
+  await addNote(content, important,1)
   revalidatePath("/notes")
   redirect("/notes")
 }
