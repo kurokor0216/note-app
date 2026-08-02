@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1785663859713,
+      "tag": "0000_futuristic_micromax",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1785665399673,
+      "tag": "0001_spotty_rocket_raccoon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785665771430,
+      "tag": "0002_brave_nekra",
+      "breakpoints": true
+    }
+  ]
+}
